@@ -1,0 +1,23 @@
+[
+  {
+    "id": "electrification-bobo-hounde-sabou",
+    "title": "Électrification de Bobo-Dioulasso, Houndé et Sabou",
+    "location": "Bobo-Dioulasso, Houndé, Sabou",
+    "category": "Réseaux d'électrification",
+    "summary": "Travaux d'électrification de plusieurs villes, qui illustrent la capacité de l'entreprise sur les réseaux de distribution."
+  },
+  {
+    "id": "postes-boulangeries-koom",
+    "title": "Postes HTA/BT des Boulangeries KOOM",
+    "location": "Burkina Faso",
+    "category": "Postes de transformation",
+    "summary": "Construction de postes de transformation HTA/BT pour un client industriel."
+  },
+  {
+    "id": "alimentation-grands-moulins",
+    "title": "Alimentation électrique des Grands Moulins Modernes du Faso",
+    "location": "Burkina Faso",
+    "category": "Alimentation industrielle",
+    "summary": "Réalisation de l'alimentation électrique d'une plateforme industrielle."
+  }
+]

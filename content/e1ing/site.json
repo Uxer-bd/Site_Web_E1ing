@@ -1,0 +1,166 @@
+{
+  "key": "e1ing",
+  "name": "Groupe E1'ING",
+  "logoShape": "wide",
+  "tagline": "Electrical Engineering Unit : l'ingénierie chez vous !",
+  "description": "Groupe E1'ING (Electrical Engineering Unit) : ingénierie électrique, infrastructures énergétiques, automatisation et solutions technologiques au Burkina Faso. Études, conception, réalisation, monitoring et supervision.",
+  "keywords": [
+    "ingénierie électrique Burkina Faso",
+    "bureau d'études électricité Bobo-Dioulasso",
+    "postes de transformation HTA/BT",
+    "armoires électriques industrielles",
+    "monitoring et supervision",
+    "automatisation industrielle Burkina Faso",
+    "E1'ING",
+    "Electrical Engineering Unit"
+  ],
+  "address": {
+    "street": "",
+    "city": "Bobo-Dioulasso",
+    "country": "Burkina Faso",
+    "countryCode": "BF"
+  },
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "email": "infos@e1ing.com"
+  },
+  "social": {
+    "facebook": "",
+    "linkedin": ""
+  },
+  "theme": {
+    "blue": "#F39411",
+    "blueDark": "#111111",
+    "blueDeep": "#000000",
+    "orange": "#F39411",
+    "orangeDark": "#B86E00",
+    "ink": "#111111",
+    "mist": "#F4F4F4",
+    "sand": "#FEF3E2"
+  },
+  "hero": {
+    "visual": "photos",
+    "badge": "Depuis 2019",
+    "eyebrow": "Ingénierie électrique et solutions technologiques",
+    "title": "L'ingénierie chez vous !",
+    "subtitle": "Études, conception, réalisation, contrôle et supervision d'infrastructures électriques, industrielles et technologiques, au Burkina Faso et dans la sous-région.",
+    "primaryCta": "Demander un devis",
+    "secondaryCta": "Découvrir nos expertises"
+  },
+  "stats": [
+    {
+      "value": "2019",
+      "label": "création du groupe par de jeunes ingénieurs"
+    },
+    {
+      "value": "4",
+      "label": "domaines d'expertise"
+    },
+    {
+      "value": "4 disciplines",
+      "label": "électricité, électronique, informatique, électromécanique"
+    },
+    {
+      "value": "2024",
+      "label": "extension à la réalisation des ouvrages"
+    }
+  ],
+  "about": {
+    "intro": [
+      "Fondé en 2019 au Burkina Faso par un groupe de jeunes ingénieurs issus de disciplines complémentaires (électricité, électronique, informatique et électromécanique), le groupe ELECTRICAL ENGINEERING UNIT (E1'ING) est une entreprise spécialisée dans l'ingénierie électrique, les infrastructures énergétiques et les solutions technologiques.",
+      "Depuis sa création, E1'ING développe une approche pluridisciplinaire de l'ingénierie, fondée sur la maîtrise technique, l'innovation et la recherche de solutions adaptées aux exigences des projets industriels et énergétiques.",
+      "Sa particularité réside dans l'agilité de ses équipes, la force de sa jeunesse et l'innovation dans la fourniture de solutions et de services dans le domaine de l'électricité."
+    ],
+    "missionLabel": "Notre vision",
+    "mission": "Faire de l'ingénierie un véritable levier de transformation technologique et industrielle en Afrique, en proposant des solutions fiables, innovantes et adaptées aux réalités du terrain.",
+    "strengths": [
+      {
+        "icon": "layers",
+        "title": "Pluridisciplinarité",
+        "text": "Des ingénieurs d'électricité, d'électronique, d'informatique et d'électromécanique réunis dans une même équipe."
+      },
+      {
+        "icon": "zap",
+        "title": "Agilité",
+        "text": "Des équipes jeunes, réactives et à l'écoute des besoins du terrain."
+      },
+      {
+        "icon": "cpu",
+        "title": "Innovation",
+        "text": "Des solutions de monitoring, de supervision et de plateformes numériques."
+      },
+      {
+        "icon": "clock",
+        "title": "Accompagnement complet",
+        "text": "Des études à la mise en service, en passant par l'exécution et le contrôle."
+      },
+      {
+        "icon": "users",
+        "title": "Réseau de partenaires",
+        "text": "Des collaborations nationales et internationales, notamment avec ND Energy et AME International."
+      },
+      {
+        "icon": "map",
+        "title": "Portée régionale",
+        "text": "Une présence au Burkina Faso et dans la sous-région."
+      }
+    ],
+    "photoHome": 2,
+    "photoPage": 3
+  },
+  "complementarity": {
+    "title": "Une complémentarité avec ND Energy",
+    "text": "E1'ING et ND Energy associent leurs compétences, leurs ressources et leurs expériences. De la conception technique à la réalisation des infrastructures, en passant par la fourniture des équipements et l'intégration de solutions technologiques, cette complémentarité répond aux besoins des entreprises industrielles, des institutions et des opérateurs énergétiques.",
+    "left": {
+      "label": "Groupe E1'ING",
+      "role": "Ingénierie et innovation",
+      "items": [
+        "Études et conception",
+        "Ingénierie industrielle",
+        "Automatismes et sécurité",
+        "Monitoring et supervision",
+        "Solutions technologiques"
+      ]
+    },
+    "right": {
+      "label": "ND Energy",
+      "role": "Construction et déploiement",
+      "items": [
+        "Réseaux électriques",
+        "Postes de transformation",
+        "Centrales énergétiques",
+        "Fournitures électriques",
+        "Infrastructures industrielles"
+      ]
+    }
+  },
+  "copy": {
+    "schemaType": "ProfessionalService",
+    "areaServed": [
+      "Bobo-Dioulasso",
+      "Burkina Faso"
+    ],
+    "aboutSeo": "Découvrez le Groupe E1'ING, entreprise d'ingénierie électrique et de solutions technologiques au Burkina Faso, fondée en 2019.",
+    "ctaTitle": "Un projet d'ingénierie électrique ou numérique ?",
+    "ctaText": "Parlez-nous de votre besoin, nous vous répondons rapidement.",
+    "servicesTitle": "Quatre domaines d'expertise",
+    "servicesText": "De l'ingénierie électrique à la digitalisation, des solutions adaptées aux réalités du terrain.",
+    "servicesSeo": "Expertises du Groupe E1'ING : ingénierie électrique, armoires industrielles, sécurité électrique, monitoring et digitalisation.",
+    "servicesHeroTitle": "Nos domaines d'expertise",
+    "servicesHeroText": "Études, conception, exécution, contrôle et mise en service.",
+    "projectsTitle": "Innovation et références",
+    "projectsSeo": "Réalisations et innovations du Groupe E1'ING, dont la plateforme DEPANNE.",
+    "projectsHeroTitle": "Réalisations et innovations",
+    "projectsHeroText": "Des solutions qui font converger ingénierie, numérique et innovation."
+  },
+  "legal": {
+    "companyName": "",
+    "legalForm": "",
+    "registration": "",
+    "headOffice": "",
+    "publisher": "",
+    "host": ""
+  },
+  "decor": "plain"
+}

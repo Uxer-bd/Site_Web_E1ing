@@ -1,0 +1,164 @@
+{
+  "key": "nd-energy",
+  "name": "ND Energy",
+  "tagline": "L'expertise au service des infrastructures électriques",
+  "description": "ND Energy, société d'électrification agréée à Bobo-Dioulasso : construction et maintenance de réseaux HTA/BT, postes de transformation, centrales solaires, éclairage public et fourniture d'équipements électriques au Burkina Faso.",
+  "keywords": [
+    "électrification Bobo-Dioulasso",
+    "postes de transformation HTA/BT",
+    "réseaux électriques Burkina Faso",
+    "centrales solaires Burkina Faso",
+    "fourniture d'équipements électriques",
+    "entreprise d'électricité Bobo-Dioulasso",
+    "ND Energy"
+  ],
+  "address": {
+    "street": "",
+    "city": "Bobo-Dioulasso",
+    "country": "Burkina Faso",
+    "countryCode": "BF"
+  },
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "email": ""
+  },
+  "social": {
+    "facebook": "",
+    "linkedin": ""
+  },
+  "theme": {
+    "blue": "#28A7E0",
+    "blueDark": "#1B7FB0",
+    "blueDeep": "#0F5C82",
+    "orange": "#F39411",
+    "orangeDark": "#B86E00",
+    "ink": "#1F2933",
+    "mist": "#EAF6FC",
+    "sand": "#FEF3E2"
+  },
+  "hero": {
+    "visual": "photos",
+    "eyebrow": "Société d'électrification agréée",
+    "title": "L'expertise au service des infrastructures électriques",
+    "subtitle": "Réseaux HTA/BT, postes de transformation, centrales solaires et installations industrielles, dans toutes les régions du Burkina Faso.",
+    "primaryCta": "Demander un devis",
+    "secondaryCta": "Découvrir nos services"
+  },
+  "stats": [
+    {
+      "value": "2",
+      "label": "bases opérationnelles : Bobo-Dioulasso et Ouagadougou"
+    },
+    {
+      "value": "7",
+      "label": "domaines d'intervention"
+    },
+    {
+      "value": "15 et 33 kV",
+      "label": "réseaux aériens et souterrains"
+    },
+    {
+      "value": "Depuis 2024",
+      "label": "fournisseur d'équipements de la SONABEL"
+    }
+  ],
+  "about": {
+    "intro": [
+      "Implantée à Bobo-Dioulasso, ND Energy est une société d'électrification agréée, spécialisée dans les infrastructures électriques et les solutions énergétiques. Elle intervient dans la conception, la construction et la maintenance des réseaux électriques HTA/BT, des postes de transformation, des centrales énergétiques et des installations industrielles.",
+      "Grâce à une flotte de véhicules et d'engins adaptés aux travaux électriques, et à des équipes techniques déployées à Bobo-Dioulasso et à Ouagadougou, ND Energy dispose des moyens humains, matériels et logistiques pour conduire des projets d'envergure dans toutes les régions du Burkina Faso.",
+      "L'entreprise est reconnue pour sa rigueur dans les délais d'exécution et sa grande capacité de construction. Depuis 2024, elle est également fournisseur d'équipements électriques de la SONABEL."
+    ],
+    "strengths": [
+      {
+        "icon": "map",
+        "title": "Présence nationale",
+        "text": "Des équipes à Bobo-Dioulasso et à Ouagadougou, et une capacité d'intervention sur l'ensemble du territoire."
+      },
+      {
+        "icon": "truck",
+        "title": "Moyens logistiques",
+        "text": "Des véhicules et des engins de manutention adaptés aux chantiers électriques."
+      },
+      {
+        "icon": "users",
+        "title": "Équipes de travaux",
+        "text": "Des équipes techniques mobilisables sur plusieurs chantiers."
+      },
+      {
+        "icon": "clock",
+        "title": "Rigueur dans les délais",
+        "text": "Un engagement reconnu sur les délais d'exécution."
+      },
+      {
+        "icon": "layers",
+        "title": "Offre complète",
+        "text": "De la construction des ouvrages à la fourniture des équipements."
+      },
+      {
+        "icon": "shield",
+        "title": "Référence institutionnelle",
+        "text": "Fournisseur d'équipements électriques de la SONABEL depuis 2024."
+      }
+    ],
+    "missionLabel": "Notre mission",
+    "mission": "Réaliser et équiper les infrastructures électriques du Burkina Faso avec rigueur, réactivité et sens du résultat.",
+    "photoHome": 4,
+    "photoPage": 5
+  },
+  "complementarity": {
+    "title": "Une complémentarité avec le Groupe E1'ING",
+    "text": "ND Energy travaille en partenariat avec le Groupe E1'ING (Electrical Engineering Unit), entreprise d'ingénierie électrique et de solutions technologiques. De la conception technique à la réalisation et à l'équipement des infrastructures, cette complémentarité répond aux besoins des entreprises industrielles, des institutions et des opérateurs énergétiques.",
+    "left": {
+      "label": "ND Energy",
+      "role": "Construction et déploiement",
+      "items": [
+        "Réseaux électriques",
+        "Postes de transformation",
+        "Centrales énergétiques",
+        "Fournitures électriques",
+        "Infrastructures industrielles"
+      ]
+    },
+    "right": {
+      "label": "Groupe E1'ING",
+      "role": "Ingénierie et innovation",
+      "items": [
+        "Études et conception",
+        "Ingénierie industrielle",
+        "Automatismes et sécurité",
+        "Monitoring et supervision",
+        "Solutions technologiques"
+      ]
+    }
+  },
+  "legal": {
+    "companyName": "",
+    "legalForm": "",
+    "registration": "",
+    "headOffice": "",
+    "publisher": "",
+    "host": ""
+  },
+  "logoShape": "round",
+  "copy": {
+    "schemaType": "ElectricalContractor",
+    "areaServed": [
+      "Bobo-Dioulasso",
+      "Burkina Faso"
+    ],
+    "aboutSeo": "Découvrez ND Energy, société d'électrification basée à Bobo-Dioulasso (Burkina Faso).",
+    "ctaTitle": "Un projet d'électrification ou d'installation ?",
+    "ctaText": "Parlez-nous de votre besoin, nous vous répondons rapidement.",
+    "servicesTitle": "Sept domaines d'intervention",
+    "servicesText": "De la construction des réseaux à la fourniture des équipements électriques.",
+    "servicesSeo": "Services de ND Energy : postes de transformation HTA/BT, réseaux 15 et 33 kV, énergie solaire, éclairage et fournitures électriques.",
+    "servicesHeroTitle": "Nos domaines d'intervention",
+    "servicesHeroText": "Construction, installation, maintenance et fourniture d'équipements électriques.",
+    "projectsTitle": "Des références concrètes",
+    "projectsSeo": "Références et chantiers de ND Energy : électrification, postes HTA/BT, alimentation industrielle.",
+    "projectsHeroTitle": "Nos références et nos chantiers",
+    "projectsHeroText": "Quelques exemples de projets menés par nos équipes."
+  },
+  "decor": "sun"
+}

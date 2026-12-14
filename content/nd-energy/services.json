@@ -1,0 +1,57 @@
+[
+  {
+    "id": "postes-de-transformation",
+    "icon": "zap",
+    "title": "Postes de transformation HTA/BT",
+    "summary": "Construction et maintenance des postes de transformation HTA/BT.",
+    "details": ["Construction de postes de transformation", "Maintenance des postes existants"]
+  },
+  {
+    "id": "reseaux-et-lignes",
+    "icon": "cable",
+    "title": "Réseaux et lignes 15 kV / 33 kV",
+    "summary": "Construction de réseaux et de lignes électriques aériennes et souterraines.",
+    "details": ["Lignes aériennes", "Réseaux souterrains", "Tensions 15 kV et 33 kV"]
+  },
+  {
+    "id": "postes-de-livraison",
+    "icon": "plug",
+    "title": "Postes de livraison et raccordement",
+    "summary": "Réalisation de postes de livraison et d'ouvrages de raccordement.",
+    "details": ["Postes de livraison", "Ouvrages de raccordement"]
+  },
+  {
+    "id": "armoires-de-distribution",
+    "icon": "grid",
+    "title": "Armoires de distribution industrielles",
+    "summary": "Fourniture et installation d'armoires électriques de distribution industrielle.",
+    "details": ["Fourniture d'armoires de distribution", "Installation sur site industriel"]
+  },
+  {
+    "id": "centrales-solaires",
+    "icon": "sun",
+    "title": "Centrales solaires",
+    "summary": "Construction et installation de centrales solaires.",
+    "details": ["Construction de centrales solaires", "Installation et mise en service"]
+  },
+  {
+    "id": "eclairage-public",
+    "icon": "bulb",
+    "title": "Réseaux d'éclairage",
+    "summary": "Construction et extension de réseaux d'éclairage public.",
+    "details": ["Construction de réseaux d'éclairage", "Extension de réseaux existants"]
+  },
+  {
+    "id": "fourniture-d-equipements",
+    "icon": "package",
+    "title": "Fourniture d'équipements électriques",
+    "summary": "Fourniture d'équipements et de matériels pour les infrastructures énergétiques et industrielles.",
+    "details": [
+      "Transformateurs de puissance et de distribution",
+      "Interrupteurs aériens IACM et IACT",
+      "Cellules moyenne tension de type SM6",
+      "Câbles HTA/BT, souterrains et aériens",
+      "Équipements et accessoires de réseaux électriques"
+    ]
+  }
+]

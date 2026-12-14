@@ -1,0 +1,28 @@
+{
+  "name": "sites-vitrines",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sites vitrines ND Energy et Groupe E1'ING - phase 1 (Next.js, export statique)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint": "tsc --noEmit",
+    "predev": "node scripts/prepare-site.mjs",
+    "prebuild": "node scripts/prepare-site.mjs",
+    "build:nd": "node scripts/build-site.mjs nd-energy",
+    "build:e1ing": "node scripts/build-site.mjs e1ing"
+  },
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

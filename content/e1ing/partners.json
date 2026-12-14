@@ -1,0 +1,50 @@
+{
+  "references": [
+    {
+      "name": "ND Energy",
+      "role": "Partenaire national",
+      "logo": ""
+    },
+    {
+      "name": "AME International",
+      "role": "Partenaire international",
+      "logo": ""
+    },
+    {
+      "name": "ENEF",
+      "role": "",
+      "logo": ""
+    },
+    {
+      "name": "Groupe AGB",
+      "role": "",
+      "logo": ""
+    },
+    {
+      "name": "SONABEL",
+      "role": "",
+      "logo": ""
+    },
+    {
+      "name": "CSERNOHORSKY",
+      "role": "",
+      "logo": ""
+    },
+    {
+      "name": "ENAWF",
+      "role": "",
+      "logo": ""
+    },
+    {
+      "name": "Orange",
+      "role": "",
+      "logo": ""
+    },
+    {
+      "name": "ELWEDI",
+      "role": "",
+      "logo": ""
+    }
+  ],
+  "suppliers": []
+}

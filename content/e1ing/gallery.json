@@ -1,0 +1,30 @@
+[
+  {
+    "image": "/images/pylone-intervention.webp",
+    "width": 540,
+    "height": 960,
+    "alt": "Technicien en intervention sur un pylône",
+    "caption": "Intervention en hauteur sur un pylône"
+  },
+  {
+    "image": "/images/site-industriel-silos.webp",
+    "width": 1016,
+    "height": 762,
+    "alt": "Site industriel avec silos et bâtiment",
+    "caption": "Site industriel : silos et bâtiment"
+  },
+  {
+    "image": "/images/poteau-intervention.webp",
+    "width": 540,
+    "height": 960,
+    "alt": "Technicien en intervention sur un poteau électrique",
+    "caption": "Intervention sur un poteau électrique"
+  },
+  {
+    "image": "/images/equipe-poteau-terrain.webp",
+    "width": 540,
+    "height": 960,
+    "alt": "Équipe sur le terrain au pied d'un poteau électrique",
+    "caption": "Équipe sur le terrain, au pied d'un poteau"
+  }
+]

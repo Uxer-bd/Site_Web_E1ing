@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ingenierie-electrique",
+    "icon": "zap",
+    "title": "Ingénierie et infrastructures électriques",
+    "summary": "Études, conception et réalisation de réseaux, d'installations HTA/BT et de postes de transformation.",
+    "details": [
+      "Études, conception et réalisation de réseaux électriques",
+      "Dimensionnement et réalisation des installations HTA/BT",
+      "Conception et réalisation de postes de transformation",
+      "Études et réalisation de systèmes de distribution électrique"
+    ]
+  },
+  {
+    "id": "ingenierie-industrielle",
+    "icon": "grid",
+    "title": "Ingénierie industrielle et électromécanique",
+    "summary": "Armoires électriques, chaînes et procédés industriels, systèmes électromécaniques.",
+    "details": [
+      "Conception et réalisation d'armoires électriques industrielles",
+      "Conception et réalisation de chaînes et procédés industriels",
+      "Intégration de systèmes électromécaniques",
+      "Optimisation et modernisation des installations industrielles"
+    ]
+  },
+  {
+    "id": "securite-protection",
+    "icon": "shield",
+    "title": "Sécurité et protection électrique",
+    "summary": "Systèmes de sécurité, dispositifs de protection, surveillance et contrôle de conformité.",
+    "details": [
+      "Conception et réalisation de systèmes de sécurité électrique",
+      "Études et intégration des dispositifs de protection",
+      "Surveillance et contrôle des installations",
+      "Suivi et contrôle de conformité des ouvrages électriques"
+    ]
+  },
+  {
+    "id": "monitoring-digitalisation",
+    "icon": "cpu",
+    "title": "Monitoring, digitalisation et innovation",
+    "summary": "Systèmes de monitoring, de supervision et plateformes technologiques.",
+    "details": [
+      "Conception et installation de systèmes de monitoring des équipements et des plateformes",
+      "Systèmes de supervision, de collecte et d'exploitation des données",
+      "Développement de plateformes technologiques"
+    ]
+  }
+]

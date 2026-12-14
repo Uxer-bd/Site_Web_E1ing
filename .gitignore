@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Ressources copiées automatiquement depuis content/<entreprise>/assets
+public/images/
+public/logo.png
+public/logo-wide.png
+public/og-image.jpg
+src/app/icon.png
+src/app/apple-icon.png
+dist/

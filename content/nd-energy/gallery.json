@@ -1,0 +1,9 @@
+[
+  { "image": "/images/equipe-chantier.webp", "width": 960, "height": 540, "alt": "Équipe de travaux de ND Energy sur un chantier", "caption": "Équipe de travaux sur un chantier" },
+  { "image": "/images/site-industriel-silos.webp", "width": 1016, "height": 762, "alt": "Site industriel avec silos et bâtiment", "caption": "Site industriel : silos et bâtiment" },
+  { "image": "/images/essais-transformateur.webp", "width": 762, "height": 1016, "alt": "Essais sur un transformateur de distribution", "caption": "Essais sur un transformateur" },
+  { "image": "/images/ligne-aerienne-poteau.webp", "width": 540, "height": 960, "alt": "Isolateurs et interrupteur aérien sur un poteau béton", "caption": "Équipements de ligne aérienne sur poteau béton" },
+  { "image": "/images/armoire-distribution-poste.webp", "width": 540, "height": 960, "alt": "Armoire de distribution électrique dans un poste", "caption": "Armoire de distribution dans un poste" },
+  { "image": "/images/equipe-intervention.webp", "width": 540, "height": 960, "alt": "Techniciens en intervention sur un poste", "caption": "Intervention d'une équipe technique" },
+  { "image": "/images/installation-compteur.webp", "width": 762, "height": 1016, "alt": "Technicien installant un compteur et raccordant des câbles", "caption": "Installation d'un compteur et raccordement de câbles" }
+]

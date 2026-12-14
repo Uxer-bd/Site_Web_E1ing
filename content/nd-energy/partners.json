@@ -1,0 +1,13 @@
+{
+  "references": [
+    { "name": "SONABEL", "role": "Client institutionnel", "logo": "" },
+    { "name": "Moulins MMF", "role": "Grands Moulins Modernes du Faso", "logo": "" },
+    { "name": "Boulangeries KOOM", "role": "Client industriel", "logo": "" },
+    { "name": "E1'ING Sarl", "role": "Partenaire en ingénierie", "logo": "" }
+  ],
+  "suppliers": [
+    { "name": "Schneider Electric", "role": "Fournisseur technologique", "logo": "" },
+    { "name": "Groupe ABB", "role": "Fournisseur technologique", "logo": "" },
+    { "name": "Philips", "role": "Fournisseur technologique", "logo": "" }
+  ]
+}
